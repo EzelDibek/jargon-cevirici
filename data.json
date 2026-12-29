@@ -1,0 +1,742 @@
+[
+  {
+    "id": "mucbir-sebep",
+    "term": "Mücbir Sebep",
+    "category": "Sözleşme & Hukuk",
+    "icon": "shield",
+    "plain": "Kimsenin engelleyemediği olağanüstü durum.",
+    "example": "Deprem, sel veya resmi yasak yüzünden teslimatı zamanında yapamaman halinde gecikme cezası işlememesi.",
+    "warning": "Her aksilik mücbir sebep sayılmaz; metinde kapsamı açıkça yazıyor mu kontrol et.",
+    "details": "Mücbir sebep, tarafların kontrolü dışında gelişen, öngörülmesi ve engellenmesi mümkün olmayan olaylardır. Bu madde aktif olduğunda, sözleşmedeki gecikme cezaları askıya alınır veya taraflara fesih hakkı doğabilir.",
+    "examples": [
+      "Bölgede ilan edilen doğal afet nedeniyle kargo ve teslimatın durması.",
+      "Savaş, salgın veya resmi ithalat/ihracat yasağı getirilmesi.",
+      "Tedarikçinin keyfi gecikmesi veya basit maliyet artışı genelde bu kapsama girmez."
+    ]
+  },
+  {
+    "id": "tebligat",
+    "term": "Tebligat",
+    "category": "Resmi İşlemler",
+    "icon": "mail",
+    "plain": "Resmi ve hukuki açıdan bağlayıcı bildirim.",
+    "example": "Mahkeme, vergi veya kira ihtarının usulüne uygun şekilde sana ulaştırılması.",
+    "warning": "Tebligat ulaştığı gün itiraz ve ödeme süreleri işlemeye başlar; görmezden gelme.",
+    "details": "Tebligat, bir hukuki işlemden resmi olarak haberdar edildiğinin kanıtıdır. PTT veya UETS üzerinden yapılır. Süreler genelde tebliğ tarihinden itibaren işlediği için tarih çok kritiktir.",
+    "examples": [
+      "İcra dairesinden gelen ödeme emri (itiraz süresi başlar).",
+      "Belediye veya vergi dairesinden gelen borç/düzeltme bildirimi.",
+      "Noter aracılığıyla gönderilen kira tahliye veya fesih ihtarı."
+    ]
+  },
+  {
+    "id": "ibra",
+    "term": "İbra",
+    "category": "İş & Sözleşme",
+    "icon": "stamp",
+    "plain": "Karşı tarafı borçtan veya talepten aklama belgesi.",
+    "example": "İşten ayrılırken 'tüm haklarımı aldım, alacağım kalmadı' diye imza atman.",
+    "warning": "Ödemeyi gerçekten almadan veya tutar netleşmeden ibra imzalama.",
+    "details": "İbra (ibraname), bir tarafın diğer tarafa karşı olan alacak veya dava haklarından vazgeçtiğini belirten yazılı beyandır. İmzaladığın anda sonradan hak iddia etmek hukuken çok zorlaşır.",
+    "examples": [
+      "İşten çıkarken imzalanan tazminat ve izin ücretlerini kapsayan ibraname.",
+      "Freelance proje bitiminde tüm ödemelerin alındığına dair yazı.",
+      "Kira sonunda ev sahibinin hasar ve borç olmadığına dair onayı."
+    ]
+  },
+  {
+    "id": "muvafakatname",
+    "term": "Muvafakatname",
+    "category": "Resmi İşlemler",
+    "icon": "check",
+    "plain": "Belirli bir işlem için yazılı onay/izin belgesi.",
+    "example": "Çocuğun tek ebeveynle yurt dışına çıkabilmesi için diğer ebeveynin noter onayı vermesi.",
+    "warning": "Kapsamı, süre sınırı ve yetki alanı dar tutulmalı.",
+    "details": "Muvafakatname, bir kişinin başka bir kişinin veya kurumun belirli bir işlemi yapmasına rıza gösterdiğini kanıtlar. Çoğu resmi işlemde noter onayı veya ıslak imza aranır.",
+    "examples": [
+      "18 yaş altı bireyin tek başına veya tek ebeveynle yurt dışına çıkması.",
+      "Kiracının daireyi ofis veya alt kiracıya açabilmesi için ev sahibinin onayı.",
+      "Ortak tapulu mülkte tadilat veya abonelik için diğer hissedarın izni."
+    ]
+  },
+  {
+    "id": "tereke",
+    "term": "Tereke",
+    "category": "Miras",
+    "icon": "scale",
+    "plain": "Vefat eden kişinin geride bıraktığı mal varlığı ve borçların tamamı.",
+    "example": "Ev ve banka hesabı kadar, varsa kredi ve vergi borçları da terekeye girer.",
+    "warning": "Borçlar varlıktan fazlaysa yasal miras reddi sürelerini kaçırma.",
+    "details": "Tereke sadece miras kalan mallar değildir; aktifler (ev, araç, nakit) kadar pasifler (kredi, vergi, icra borçları) de terekedir.",
+    "examples": [
+      "Bankadaki mevduat, tapulu taşınmazlar ve araçlar.",
+      "Ödenmemiş kredi kartı, ihtiyaç kredisi ve vergi borçları.",
+      "Kefalet kaynaklı doğmuş ve devam eden mali yükümlülükler."
+    ]
+  },
+  {
+    "id": "rayic-bedel",
+    "term": "Rayiç Bedel",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "home",
+    "plain": "Bir malın o günkü piyasa alım-satım değeri.",
+    "example": "Evin tapu değeri yerine, aynı muhitte gerçekten satılabileceği yaklaşık tutar.",
+    "warning": "Belediye arsa/bina değeri ile piyasa rayici birbirine karıştırılmamalı.",
+    "details": "Rayiç bedel, bir malın serbest piyasada alıcı ve satıcının baskı altında olmadan anlaşabileceği güncel fiyattır. Sigorta, tapu ve vergi uyuşmazlıklarında sıkça geçer.",
+    "examples": [
+      "Kaza sonrası aracın pert olması durumunda belirlenen piyasa değeri.",
+      "Kira tespit davalarında bölgedeki benzer dairelerin ortalama kirası.",
+      "Emlak vergisi için açıklanan asgari metrekare değeri."
+    ]
+  },
+  {
+    "id": "ihtiyati-haciz",
+    "term": "İhtiyati Haciz",
+    "category": "Borç & Hukuk",
+    "icon": "lock",
+    "plain": "Alacağın tahsilini güvence altına almak için geçici el koyma kararı.",
+    "example": "Dava sonuçlanmadan borçlunun mal kaçırmasını önlemek için hesap/araç üzerine tedbir konması.",
+    "warning": "Süreye bağlı itiraz hakkı vardır; tebliğ tarihine dikkat et.",
+    "details": "İhtiyati haciz, kesin icra satışı değil geçici kilit gibidir. Alacaklı mal kaçırma riskini mahkemeye ikna ederse dava bitmeden varlık devrini engelleyebilir.",
+    "examples": [
+      "Karşılıksız çek veya senet nedeniyle banka hesaplarına bloke konması.",
+      "Borçlunun aracına satılamaz şerhi düşülmesi.",
+      "İleride tahsil edilebilsin diye taşınmaz üzerine tedbir konulması."
+    ]
+  },
+  {
+    "id": "temlik",
+    "term": "Temlik",
+    "category": "Finans & Sözleşme",
+    "icon": "transfer",
+    "plain": "Bir alacağı veya hakkı başka bir kişiye devretme.",
+    "example": "Bir şirketin müşterisinden olan faturasını bankaya devretmesi.",
+    "warning": "Hangi alacağın, ne kadarlık kısmının devredildiği net yazmalı.",
+    "details": "Alacağın temliki, alacaklının hakkını üçüncü bir kişiye devretmesidir. Borçlunun rızası şart değildir ama borçluya bildirilmesi gerekir.",
+    "examples": [
+      "Faktoring şirketlerine fatura alacağının devredilmesi.",
+      "İnşaat firmasının daire satışından doğan alacağını bankaya temlik etmesi.",
+      "Ajans alacağının başka bir ortağa yazılı olarak devredilmesi."
+    ]
+  },
+  {
+    "id": "konkordato",
+    "term": "Konkordato",
+    "category": "Borç & Hukuk",
+    "icon": "clock",
+    "plain": "Borçlu şirketin iflas etmeden borçlarını yapılandırma koruması.",
+    "example": "Nakit sıkışıklığı yaşayan bir firmanın mahkeme gözetiminde borçlarını taksitlendirmesi.",
+    "warning": "Konkordato sürecindeki firmaya ödeme/teslimat yapmadan önce resmi durumu kontrol et.",
+    "details": "Konkordato, batma noktasına gelmemiş ama vadesinde ödemekte zorlanan işletmelere tanınan yasal nefes alanıdır. Mühlet süresinde icra takipleri geçici olarak durur.",
+    "examples": [
+      "Borçların 24 ayda taksitlendirilmesi planı.",
+      "Mühlet süresince yeni haciz işlemlerinin durdurulması.",
+      "Komiser denetiminde nakit akışı yönetimi."
+    ]
+  },
+  {
+    "id": "feragat",
+    "term": "Feragat",
+    "category": "Sözleşme & Hukuk",
+    "icon": "shield",
+    "plain": "Sahip olduğun bir haktan kendi isteğinle vazgeçmek.",
+    "example": "Açtığın bir davayı veya miras hakkını yazılı olarak geri çekmen.",
+    "warning": "Feragat genellikle kesindir; aynı konuda tekrar dava açamayabilirsin.",
+    "details": "Feragat, tek taraflı ve geri dönülmesi çok zor bir hukuki işlemdir. Geçici erteleme gibi düşünülmemelidir.",
+    "examples": [
+      "Dava açtıktan sonra haklardan feragat dilekçesi vermek.",
+      "Sözleşmede tazminat veya cayma hakkından peşinen vazgeçmek.",
+      "İşe iade davasından feragat edilmesi."
+    ]
+  },
+  {
+    "id": "ihtarname",
+    "term": "İhtarname",
+    "category": "Resmi İşlemler",
+    "icon": "mail",
+    "plain": "Bir konuyu yazılı ve resmi olarak uyarmak/hatırlatmak.",
+    "example": "Ödenmeyen kira veya geciken teslimat için noterden resmi uyarı göndermek.",
+    "warning": "Verilen süre dolduğunda hukuki süreç başlayabilir.",
+    "details": "İhtarname, sözlü uyarıyı resmi kayıt altına alır. Çoğu dava türünde önce ihtarname çekilmesi şarttır ve temerrüt tarihini başlatır.",
+    "examples": [
+      "Ödenmeyen kira için noterden 30 günlük süre verilmesi.",
+      "Sözleşmeye uymayan firmaya tamamlama uyarısı.",
+      "Haklı nedenle fesih bildirimi."
+    ]
+  },
+  {
+    "id": "temerrut",
+    "term": "Temerrüt",
+    "category": "Finans & Sözleşme",
+    "icon": "clock",
+    "plain": "Borcu veya işi zamanında yerine getirmeyip gecikmeye düşmek.",
+    "example": "Kredi veya kira ödeme günü geçtikten sonra faiz işlemeye başlaması.",
+    "warning": "Temerrüt faizi normal faizden yüksek olabilir; vade tarihlerini takip et.",
+    "details": "Temerrüt, hukuken gecikmiş sayılma halidir; faiz, cezai şart veya fesih hakkı doğurabilir.",
+    "examples": [
+      "Son ödeme tarihi geçen faturaya gecikme zammı eklenmesi.",
+      "Taksitlerin aksamasıyla borcun muaccel hale gelmesi.",
+      "Teslim tarihini geçiren yüklenicinin cezai şart ödemesi."
+    ]
+  },
+  {
+    "id": "muacceliyet",
+    "term": "Muacceliyet",
+    "category": "Finans & Sözleşme",
+    "icon": "clock",
+    "plain": "Borcun vadesinin gelmesi ve istenebilir hale gelmesi.",
+    "example": "Üst üste iki taksit ödenmeyince kalan tüm taksitlerin tek seferde istenmesi.",
+    "warning": "Muacceliyet şartı sözleşmede açıkça yazıyor mu kontrol et.",
+    "details": "Vadesi henüz gelmemiş borç müeccel, ödenme zamanı gelmiş borç muacceldir. Muacceliyet kaydı, gecikmede tüm borcu hızlandırabilir.",
+    "examples": [
+      "Kredi sözleşmesinde taksit aksaması nedeniyle kalan bakiyenin kapatılmasının istenmesi.",
+      "Kira döneminin başlamasıyla kira bedelinin talep edilebilir olması."
+    ]
+  },
+  {
+    "id": "hacz-i-kabil-olmayan",
+    "term": "Haczedilemezlik",
+    "category": "Borç & Hukuk",
+    "icon": "lock",
+    "plain": "Borç nedeniyle el konulamayan zorunlu mal ve gelir koruması.",
+    "example": "Asgari yaşam için gerekli temel eşyaların veya bazı sosyal yardımların korunması.",
+    "warning": "Koruma kapsamı istisnalara tabi olabilir; feragat maddelerine dikkat et.",
+    "details": "Kanun koyucu, borçlunun tamamen aç ve açıkta kalmaması için bazı mal ve alacaklara haciz sınırları getirir.",
+    "examples": [
+      "Zorunlu ev eşyalarının korunması.",
+      "Bazı nafaka ve sosyal destek ödemelerinde sınırlı koruma."
+    ]
+  },
+  {
+    "id": "zilyetlik",
+    "term": "Zilyetlik",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "home",
+    "plain": "Bir eşya veya taşınmaz üzerinde fiili hakimiyet/kullanım.",
+    "example": "Evin tapusu başkasında olsa da içinde oturan kiracının fiili zilyet olması.",
+    "warning": "Zilyetlik tek başına mülkiyet (tapu) demek değildir.",
+    "details": "Mülkiyet hukuki hak, zilyetlik ise fiili durumdur. Hırsızlık veya izinsiz müdahalede zilyetlik koruması devreye girer.",
+    "examples": [
+      "Kiracının kiraladığı daireyi kullanması.",
+      "Emanet alınan cihazın fiilen elde tutulması."
+    ]
+  },
+  {
+    "id": "intifa-hakki",
+    "term": "İntifa Hakkı",
+    "category": "Miras",
+    "icon": "scale",
+    "plain": "Bir maldan başkasının mülkiyeti sürerken yararlanma ve gelir alma hakkı.",
+    "example": "Evin çıplak mülkiyeti çocuğa geçerken anne/babanın ömür boyu evde oturması veya kiraya vermesi.",
+    "warning": "Tapuda intifa şerhi varsa satış ve kullanım senaryoları değişir.",
+    "details": "İntifa hakkı sahibine kullanım ve semere (kira vb.) alma yetkisi verir; ancak malı satma veya yok etme yetkisi vermez.",
+    "examples": [
+      "Miras paylaşımında eşe tanınan oturma/kira hakkı.",
+      "Bağışlanan taşınmazda ömür boyu kullanım kaydı."
+    ]
+  },
+  {
+    "id": "takipsizlik-karari",
+    "term": "KYOK (Kovuşturmaya Yer Olmadığı)",
+    "category": "Resmi İşlemler",
+    "icon": "check",
+    "plain": "Savcılığın dava açmaya yeterli şüphe/delil bulamaması kararı.",
+    "example": "Şikâyet sonrası yapılan incelemede suç unsuru görülmemesi.",
+    "warning": "İtiraz süresi vardır; gerekçeli kararı okuyup eksik delil varsa değerlendir.",
+    "details": "KYOK, soruşturma aşamasında dosyanın kapanmasıdır. Yeni ve güçlü deliller çıkarsa dosya yeniden açılabilir.",
+    "examples": [
+      "Hukuki uyuşmazlık olduğu değerlendirilen şikâyet dosyası.",
+      "Delil yetersizliği nedeniyle kapatılan soruşturma."
+    ]
+  },
+  {
+    "id": "istinaf",
+    "term": "İstinaf",
+    "category": "Borç & Hukuk",
+    "icon": "scale",
+    "plain": "İlk derece mahkemesi kararının hem hukuk hem delil yönünden ikinci kez incelenmesi.",
+    "example": "Yerel mahkemenin kararına karşı Bölge Adliye Mahkemesine başvuru.",
+    "warning": "Süre kaçırılırsa karar kesinleşebilir.",
+    "details": "İstinaf, temyizden farklı olarak olayın maddi yönünü de yeniden değerlendirebilir.",
+    "examples": [
+      "İş mahkemesi kararına karşı bölge mahkemesine başvuru.",
+      "Tazminat miktarının yeniden incelenmesi talebi."
+    ]
+  },
+  {
+    "id": "temyiz",
+    "term": "Temyiz",
+    "category": "Borç & Hukuk",
+    "icon": "scale",
+    "plain": "Kararın usul ve kanuna uygunluğunun yüksek mahkemece denetlenmesi.",
+    "example": "Yargıtay veya Danıştay önünde hukuki denetim süreci.",
+    "warning": "Her karar temyize açık değildir; parasal sınırlar bulunabilir.",
+    "details": "Temyizde temel odak, mahkemenin kanunu doğru uygulayıp uygulamadığıdır.",
+    "examples": [
+      "Yargıtay incelemesine giden hukuk dosyası.",
+      "İdari işlem iptali davasında Danıştay denetimi."
+    ]
+  },
+  {
+    "id": "kefalet",
+    "term": "Kefalet",
+    "category": "Finans & Sözleşme",
+    "icon": "transfer",
+    "plain": "Başkasının borcunu ödememesi halinde sorumluluk üstlenme taahhüdü.",
+    "example": "Arkadaşının kredisine veya kira sözleşmesine kefil olman.",
+    "warning": "Adi kefalet ile müteselsil kefalet farkını mutlaka oku; tutar ve süre sınırı koy.",
+    "details": "Müteselsil kefalette alacaklı, asıl borçluyu beklemeden doğrudan kefilden tahsilat isteyebilir.",
+    "examples": [
+      "Kira sözleşmesinde kefil imzası.",
+      "Ticari kredi için kefaletname."
+    ]
+  },
+  {
+    "id": "cezai-sart",
+    "term": "Cezai Şart",
+    "category": "İş & Sözleşme",
+    "icon": "stamp",
+    "plain": "Sözleşmeye aykırılıkta baştan belirlenen tazminat/ceza tutarı.",
+    "example": "Projeyi 10 gün geç teslim edersen günlük sabit tutar ödeyeceğin maddesi.",
+    "warning": "Orantısız yüksek cezai şart maddelerini imzalamadan önce pazarlık et.",
+    "details": "Zarar ispatı zorunluluğunu azaltır veya ortadan kaldırabilir; sözleşmede açıkça yazması gerekir.",
+    "examples": [
+      "Erken fesih durumunda sabit tazminat maddesi.",
+      "Gizlilik ihlalinde öngörülen ceza."
+    ]
+  },
+  {
+    "id": "gizlilik-sozlesmesi-nda",
+    "term": "Gizlilik Sözleşmesi (NDA)",
+    "category": "İş & Sözleşme",
+    "icon": "lock",
+    "plain": "Paylaşılan ticari/teknik bilgilerin üçüncü kişilerle paylaşılmaması taahhüdü.",
+    "example": "Görüşme öncesi ürün fikri, müşteri listesi veya kodun korunması.",
+    "warning": "Süresi, istisnaları ve tek taraflı/çift taraflı olması net olmalı.",
+    "details": "NDA, kamuya açık hale gelmiş veya zaten bilinen bilgileri kapsamaz; ihlalde tazminat doğabilir.",
+    "examples": [
+      "Yatırımcı görüşmesi öncesi sunum gizliliği.",
+      "Dış kaynak geliştiriciyle kaynak kod/API paylaşımı."
+    ]
+  },
+  {
+    "id": "fikri-mulkiyet-devri",
+    "term": "Fikri Mülkiyet Devri",
+    "category": "İş & Sözleşme",
+    "icon": "stamp",
+    "plain": "Eser/kod/tasarım üzerindeki hakların başka tarafa geçmesi.",
+    "example": "Ödeme tamamlandığında logonun veya web uygulamasının tüm haklarının müşteriye devri.",
+    "warning": "Kendi hazır kütüphanelerini veya açık kaynak bileşenlerini kapsam dışı bırak.",
+    "details": "Sadece kullanım lisansı vermekle tam devir aynı şey değildir.",
+    "examples": [
+      "Özel yazılım tesliminde hak devri maddesi.",
+      "Marka/tasarım ajansı sözleşmesi."
+    ]
+  },
+  {
+    "id": "acik-riza",
+    "term": "Açık Rıza",
+    "category": "Resmi İşlemler",
+    "icon": "check",
+    "plain": "Kişisel verinin işlenmesi için özgür iradeyle verilen onay.",
+    "example": "Pazarlama e-postası veya konum verisi için ayrı ve bilgilendirilmiş onay.",
+    "warning": "Hizmet şartına gizlenmiş zorunlu kutucuk açık rıza sayılmaz.",
+    "details": "Belirli bir konuya ilişkin, bilgilendirmeye dayanan ve geri alınabilir bir onaydır.",
+    "examples": [
+      "Analitik çerezler için onay seçeneği.",
+      "Kampanya bildirimleri için tercih kutusu."
+    ]
+  },
+  {
+    "id": "verbis-aydinlatma",
+    "term": "Aydınlatma Metni",
+    "category": "Resmi İşlemler",
+    "icon": "mail",
+    "plain": "Hangi verinin, neden, ne kadar süre ve kimlerle paylaşıldığının bildirimi.",
+    "example": "Kayıt olurken verilerin saklama süresini ve haklarını anlatan metin.",
+    "warning": "Aydınlatma metni açık rıza yerine geçmez; ikisi ayrı kavramdır.",
+    "details": "Veri sorumlusunun şeffaflık yükümlülüğüdür; kullanıcı haklarını (silme, erişim, itiraz) içerir.",
+    "examples": [
+      "Web sitesi iletişim formu altındaki bilgilendirme.",
+      "Mobil uygulama gizlilik özeti."
+    ]
+  },
+  {
+    "id": "hak-dusurucu-sure",
+    "term": "Hak Düşürücü Süre",
+    "category": "Sözleşme & Hukuk",
+    "icon": "clock",
+    "plain": "Kullanılmadığında hakkın kendisini tamamen ortadan kaldıran süre.",
+    "example": "Belirli bir itiraz veya dava hakkının yasal pencere kapanınca düşmesi.",
+    "warning": "Zamanaşımından farklı olarak çoğu durumda durmaz veya uzamaz.",
+    "details": "Hakim bu süreyi taraflar ileri sürmese bile kendiliğinden gözetir.",
+    "examples": [
+      "Ayıplı mal bildirim/başvuru süreleri.",
+      "Kanunda açıkça sınırlandırılmış iptal/itiraz süreleri."
+    ]
+  },
+  {
+    "id": "zamanasimi",
+    "term": "Zamanaşımı",
+    "category": "Sözleşme & Hukuk",
+    "icon": "clock",
+    "plain": "Alacak veya dava hakkının kanuni süre geçince icra/dava zoruyla istenemez hale gelmesi.",
+    "example": "Yıllar önce doğmuş bir faturanın takip edilmemesi sonucu borçlunun zamanaşımı itirazı yapabilmesi.",
+    "warning": "Borç tamamen yok olmaz; karşı taraf zamanaşımı ileri sürmezse takip devam edebilir.",
+    "details": "Hak düşürücü süreden farklı olarak zamanaşımı durabilir veya kesilebilir; alacaklı itiraz etmezse yargıç kendiliğinden dikkate almaz.",
+    "examples": [
+      "Ticari alacak veya sözleşme kaynaklı tazminat süreleri.",
+      "İcra emrine itirazda zamanaşımı def'i."
+    ]
+  },
+  {
+    "id": "sakli-pay",
+    "term": "Saklı Pay",
+    "category": "Miras",
+    "icon": "scale",
+    "plain": "Miras bırakanın vasiyet veya bağışla dahi ortadan kaldıramadığı miras oranı.",
+    "example": "Çocuğun veya sağ kalan eşin miras payının belirli bir kısmının güvence altında olması.",
+    "warning": "Saklı pay zedelenirse tenkis davası gündeme gelebilir.",
+    "details": "Altsoy, anne-baba ve sağ kalan eş için kanunen korunan asgari paydır.",
+    "examples": [
+      "Tüm malvarlığının tek bir vakfa bırakılmasına karşı mirasçı itirazı.",
+      "Sağken yapılan bağışların mirastan mal kaçırma sayılması."
+    ]
+  },
+  {
+    "id": "reddi-miras",
+    "term": "Reddi Miras",
+    "category": "Miras",
+    "icon": "shield",
+    "plain": "Vefat eden kişinin tüm malvarlığı ve borçlarını birlikte reddetme.",
+    "example": "Terekenin borçlarının varlıklarından fazla olması halinde mirasçıların mirası kabul etmemesi.",
+    "warning": "Yasal süre genelde 3 aydır; süreyi kaçırırsan hükmen kabul doğabilir.",
+    "details": "Sulh hukuk mahkemesine yazılı veya sözlü beyanla yapılır; mirasın bir kısmını alıp borcunu reddetmek mümkün değildir.",
+    "examples": [
+      "Kredi ve vergi borcu yüksek terekenin reddi.",
+      "Mirasçıların birlikte veya ayrı ayrı mirası reddetmesi."
+    ]
+  },
+  {
+    "id": "istihkak-iddiasi",
+    "term": "İstihkak İddiası",
+    "category": "Borç & Hukuk",
+    "icon": "lock",
+    "plain": "Haczedilen malın borçluya değil, üçüncü kişiye ait olduğunu öne sürme.",
+    "example": "Aynı evde yaşayan akrabanın televizyonu veya bilgisayarı için fatura/belge sunması.",
+    "warning": "İcra memuruna tutanakta açıkça beyan edilmeli ve süresi içinde takip edilmeli.",
+    "details": "İstihkak prosedürü, yanlış kişinin eşyasının satışını önlemek için işletilir.",
+    "examples": [
+      "Kiracının evindeki eşyalara ev sahibinin borcu için haciz konması.",
+      "İş yerindeki emanet ekipmanlara ilişkin itiraz."
+    ]
+  },
+  {
+    "id": "ilamsiz-icra",
+    "term": "İlamsız İcra",
+    "category": "Borç & Hukuk",
+    "icon": "transfer",
+    "plain": "Mahkeme kararı olmadan, doğrudan ödeme emriyle başlatılan icra takibi.",
+    "example": "Fatura veya kira alacağı için icra dairesinden ödeme emri gönderilmesi.",
+    "warning": "Ödeme emrine süresi içinde itiraz etmezsen takip kesinleşir.",
+    "details": "Borçlu itiraz ederse takip durur; alacaklı itirazın kaldırılması veya iptali davası açmak zorunda kalır.",
+    "examples": [
+      "Ödenmemiş aidat veya kira için genel haciz yoluyla takip.",
+      "Kambiyo senetlerine özgü haciz yolu."
+    ]
+  },
+  {
+    "id": "ihtiyati-tedbir",
+    "term": "İhtiyati Tedbir",
+    "category": "Borç & Hukuk",
+    "icon": "shield",
+    "plain": "Dava süresince telafisi güç zararları önlemek için geçici mahkeme koruması.",
+    "example": "Tapu devri veya marka kullanımı davasında işlemin geçici olarak durdurulması.",
+    "warning": "Karşı taraf teminat göstererek tedbirin kaldırılmasını isteyebilir.",
+    "details": "İhtiyati haciz para alacaklarına odaklanırken, tedbir daha geniş uyuşmazlıklarda durumu dondurur.",
+    "examples": [
+      "Haksız rekabet veya taklit ürün satışının geçici durdurulması.",
+      "Aile konutu şerhi veya taşınmaz devrine sınırlama."
+    ]
+  },
+  {
+    "id": "tahliye-taahhutnamesi",
+    "term": "Tahliye Taahhütnamesi",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "home",
+    "plain": "Kiracının konutu belirli bir tarihte boşaltacağına dair yazılı sözü.",
+    "example": "Kira sözleşmesinden sonra belirlenen tarihte evi teslim etme taahhüdü.",
+    "warning": "Tarihinin sonradan doldurulması, imzanın baskı altında alınması gibi hususlar uyuşmazlık doğurur.",
+    "details": "Geçerlilik koşulları sıkı incelenir; icra yoluyla tahliyede tarih ve şekil şartları belirleyicidir.",
+    "examples": [
+      "Belirli tarihte evi teslim etme beyanı.",
+      "Tahliye tarihinin geçmesi üzerine icra takibi başlatılması."
+    ]
+  },
+  {
+    "id": "kira-tespit-davasi",
+    "term": "Kira Tespit Davası",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "home",
+    "plain": "Kira bedelinin rayiç ve yasal sınırlara göre mahkemece yeniden belirlenmesi.",
+    "example": "Beş yılı dolduran kira ilişkisinde piyasa kirasına yaklaştırma talebi.",
+    "warning": "Dava açma süresi ve yeni döneme etki tarihi kritik öneme sahiptir.",
+    "details": "Taraflar anlaşamadığında bilirkişi ve emsal incelemesiyle hakim yeni bedeli saptar.",
+    "examples": [
+      "Uzun süreli konut veya işyeri kirasında bedel güncellemesi.",
+      "Emsal kira sözleşmelerinin dosyaya sunulması."
+    ]
+  },
+  {
+    "id": "kat-mulkiyeti",
+    "term": "Kat Mülkiyeti",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "home",
+    "plain": "Tamamlanmış bir yapıda bağımsız bölüm (daire/dükkan) için müstakil tapu.",
+    "example": "İskânı alınmış binada her dairenin ayrı tapuya kavuşması.",
+    "warning": "Kat irtifakı ile karıştırılmamalı; inşaat bitip yapı kullanım izni alındıktan sonra oluşur.",
+    "details": "Ortak alan giderleri, aidat ve yönetim planı kuralları kat mülkiyeti çerçevesinde yürür.",
+    "examples": [
+      "İskân sonrası tapu cins tashihi.",
+      "Site yönetim planında ortak alan kullanımı."
+    ]
+  },
+  {
+    "id": "vergi-ziyai",
+    "term": "Vergi Ziyaı",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "scale",
+    "plain": "Verginin zamanında veya tam tahakkuk ettirilmemesi ya da eksik ödenmesi.",
+    "example": "Beyannamede gelir veya KDV'nin düşük gösterilmesi sonucu hazine kaybı doğması.",
+    "warning": "Pişmanlıkla beyan veya uzlaşma yolları sürelere bağlıdır.",
+    "details": "Çoğu durumda vergi aslına ek olarak vergi ziyaı cezası ve gecikme faizi gündeme gelir.",
+    "examples": [
+      "Eksik fatura beyanı nedeniyle çıkan tarhiyat.",
+      "Vergi incelemesi sonrası re'sen matrah farkı."
+    ]
+  },
+  {
+    "id": "tarhiyat",
+    "term": "Tarhiyat",
+    "category": "Gayrimenkul & Vergi",
+    "icon": "mail",
+    "plain": "Vergi dairesinin matrah ve vergi tutarını idari işlemle hesaplayıp belirlemesi.",
+    "example": "İnceleme raporu sonrası mükellef adına vergi/ceza ihbarnamesi düzenlenmesi.",
+    "warning": "İhbarname tebliğinden itibaren dava, uzlaşma veya indirim süreleri işler.",
+    "details": "Tarhiyat tek başına kesin tahsilat değil, itiraz/dava yolları açık bir idari belirlemedir.",
+    "examples": [
+      "İkmalen veya re'sen vergi tarhiyatı.",
+      "Vergi/ceza ihbarnamesine karşı uzlaşma başvurusu."
+    ]
+  },
+  {
+    "id": "ihbar-tazminati",
+    "term": "İhbar Tazminatı",
+    "category": "İş & Sözleşme",
+    "icon": "stamp",
+    "plain": "Belirsiz süreli iş sözleşmesini yasal bildirim süresine uymadan feshedenin ödediği bedel.",
+    "example": "Kıdeme göre değişen ihbar süresini beklemeden işten ayrılan veya çıkarılan tarafın tazminatı.",
+    "warning": "Haklı nedenle derhal fesihte kural olarak ihbar tazminatı doğmaz.",
+    "details": "Çalışma süresine göre 2 ila 8 hafta arasında değişen bildirim süreleri esas alınır.",
+    "examples": [
+      "Bildirim süresi verilmeden yapılan işçi çıkışı.",
+      "İstifa sürecinde ihbar süresine uyulmaması."
+    ]
+  },
+  {
+    "id": "kidem-tazminati",
+    "term": "Kıdem Tazminatı",
+    "category": "İş & Sözleşme",
+    "icon": "check",
+    "plain": "Belirli koşullarda işten ayrılan çalışana çalışma yılına göre ödenen tazminat.",
+    "example": "En az bir yıl çalışmanın ardından haklı fesih veya emeklilik halinde doğan ödeme.",
+    "warning": "Her istifa kıdem tazminatı doğurmaz; kanuni istisnalar kontrol edilmelidir.",
+    "details": "Giydirilmiş brüt ücret ve tavan sınırı dikkate alınarak hesaplanır.",
+    "examples": [
+      "Emeklilik veya askerlik nedeniyle ayrılış.",
+      "İşverenin haksız/geçersiz feshi sonrası ödeme."
+    ]
+  },
+  {
+    "id": "hakli-fesih",
+    "term": "Haklı Fesih",
+    "category": "İş & Sözleşme",
+    "icon": "shield",
+    "plain": "Sözleşmenin sürdürülmesini çekilmez kılan nedenle derhal sona erdirilmesi.",
+    "example": "Ücretin sürekli ödenmemesi veya iş sağlığı/güvenliği ihlali nedeniyle çalışanın feshi.",
+    "warning": "Gerekçe yazılı ve somut olmalı; öğrenme tarihinden itibaren hak düşürücü sürelere dikkat et.",
+    "details": "Hem işçi hem işveren açısından ihbar süresi beklemeden çıkış imkânı doğurabilir.",
+    "examples": [
+      "Maaşın SGK/banka kayıtlarına yansımaması veya gecikmesi.",
+      "Güven ilkesini ağır zedeleyen davranışlar."
+    ]
+  },
+  {
+    "id": "ise-iade",
+    "term": "İşe İade Davası",
+    "category": "İş & Sözleşme",
+    "icon": "scale",
+    "plain": "Geçerli sebep olmadan işten çıkarılan çalışanın eski işine dönme talebi.",
+    "example": "Performans veya küçülme gerekçesinin somutlanamadığı fesihlerde açılan dava.",
+    "warning": "Arabuluculuk ve dava açma süreleri çok kısadır; kaçırılmamalı.",
+    "details": "Kabul halinde boşta geçen süre ücreti ve işe başlatmama tazminatı gündeme gelebilir.",
+    "examples": [
+      "Zorunlu arabuluculuk tutanağı sonrası iş mahkemesi başvurusu.",
+      "İşverenin işe başlatmaması halinde tazminat hesabı."
+    ]
+  },
+  {
+    "id": "arabuluculuk",
+    "term": "Arabuluculuk",
+    "category": "Resmi İşlemler",
+    "icon": "check",
+    "plain": "Uyuşmazlığın dava öncesi bağımsız üçüncü kişi eşliğinde müzakereyle çözümü.",
+    "example": "İşçilik alacakları veya ticari uyuşmazlıklarda anlaşma tutanağı aranması.",
+    "warning": "Dava şartı olan alanlarda başvurulmadan açılan dava usulden reddedilebilir.",
+    "details": "Anlaşma sağlanırsa düzenlenen tutanak belirli şartlarda ilam niteliğinde sayılır.",
+    "examples": [
+      "Kıdem/fazla mesai görüşmeleri.",
+      "Ticari fatura uyuşmazlıklarında ilk oturum."
+    ]
+  },
+  {
+    "id": "vekaletname",
+    "term": "Vekaletname",
+    "category": "Resmi İşlemler",
+    "icon": "stamp",
+    "plain": "Bir başkasının senin adına hukuki işlem yapmasına yetki veren noter belgesi.",
+    "example": "Avukatın duruşmaya girmesi veya tapu/araç işlemlerinin vekilce yürütülmesi.",
+    "warning": "Genel yetki yerine özel yetki gerektiren işlemlerde (satış, feragat, sulh) metni kontrol et.",
+    "details": "İstendiğinde azilname ile geri alınabilir; süre veya kapsam sınırlaması konulabilir.",
+    "examples": [
+      "Dava takibi için avukat vekaletnamesi.",
+      "Araç devri veya banka işlemleri için özel yetki."
+    ]
+  },
+  {
+    "id": "azilname",
+    "term": "Azilname",
+    "category": "Resmi İşlemler",
+    "icon": "mail",
+    "plain": "Daha önce verilmiş vekalet yetkisinin geri alındığını bildiren noter belgesi.",
+    "example": "Vekilin senin adına yeni işlem yapmasını durdurmak için resmi geri çekme.",
+    "warning": "İlgili kurumlara ve vekile tebliğ edilmesi sürecin sağlıklı işlemesi için önemlidir.",
+    "details": "Vekalet ilişkisini sona erdirir; doğmuş ücret veya masraf hakları ayrıca değerlendirilir.",
+    "examples": [
+      "Tapu veya mali vekaletin iptali.",
+      "Avukatlık ilişkisinin azil yoluyla sonlandırılması."
+    ]
+  },
+  {
+    "id": "maddi-manevi-tazminat",
+    "term": "Maddi / Manevi Tazminat",
+    "category": "Sözleşme & Hukuk",
+    "icon": "scale",
+    "plain": "Hukuka aykırı fiilin malvarlığındaki (maddi) veya ruhsal bütünlükteki (manevi) zararı.",
+    "example": "Kaza sonrası onarım/tedavi gideri maddi, yaşanan ağır elem ve üzüntü manevi zarardır.",
+    "warning": "Zarar ile fiil arasındaki illiyet bağı ve ispat belgeleri belirleyicidir.",
+    "details": "Manevi tazminat zarar gideriminden ziyade tatmin işlevi görür; miktarı hakim takdir eder.",
+    "examples": [
+      "Trafik kazası kaynaklı değer kaybı ve tedavi masrafı.",
+      "Kişilik haklarının ihlali nedeniyle açılan dava."
+    ]
+  },
+  {
+    "id": "illiyet-bagi",
+    "term": "İlliyet Bağı",
+    "category": "Sözleşme & Hukuk",
+    "icon": "transfer",
+    "plain": "Zarar ile ona yol açtığı iddia edilen eylem/ihmal arasındaki neden-sonuç ilişkisi.",
+    "example": "Eksik uyarı levhası olmasaydı düşme kazasının gerçekleşmeyeceğinin gösterilmesi.",
+    "warning": "İlliyet bağı koparsa sorumluluk veya tazminat talebi düşebilir.",
+    "details": "Hukuki sorumluluğun temel taşlarından biridir; mücbir sebep bu bağı kesebilir.",
+    "examples": [
+      "Ayıplı ürün ile oluşan hasar arasındaki bağ.",
+      "Sözleşme ihlali ile doğan gelir kaybı."
+    ]
+  },
+  {
+    "id": "kusursuz-sorumluluk",
+    "term": "Kusursuz Sorumluluk",
+    "category": "Sözleşme & Hukuk",
+    "icon": "shield",
+    "plain": "İhmal veya kast aranmaksızın, tehlike ya da sıfat nedeniyle doğan sorumluluk.",
+    "example": "İşletme veya araç sahibinin belirli kazalarda kusuru olmasa da tazminat ödemesi.",
+    "warning": "Sigorta poliçeleri ve istisna halleri somut olaya göre ayrıca incelenir.",
+    "details": "Kanun koyucu bazı alanlarda mağduru korumak için kusur ispatı yükünü hafifletir veya kaldırır.",
+    "examples": [
+      "Tehlike sorumluluğu doğuran faaliyetler.",
+      "Adam çalıştıranın özen yükümlülüğü çerçevesi."
+    ]
+  },
+  {
+    "id": "ayip-ihbari",
+    "term": "Ayıp İhbarı",
+    "category": "İş & Sözleşme",
+    "icon": "mail",
+    "plain": "Satın alınan mal veya hizmetteki kusurun satıcıya süresinde bildirilmesi.",
+    "example": "Teslim alınan cihazdaki gizli arızayı fark eder etmez kayıt altına alıp bildirmek.",
+    "warning": "Açık ayıp ile gizli ayıbın bildirim süreleri farklıdır; gecikme hak kaybı doğurabilir.",
+    "details": "Bedel indirimi, ücretsiz onarım, değişim veya sözleşmeden dönme haklarının temelidir.",
+    "examples": [
+      "Kargodan çıkan hasarlı ürün için tutanak ve bildirim.",
+      "Teslim edilen yazılımda sözleşmeye aykırı eksiklik."
+    ]
+  },
+  {
+    "id": "cayma-hakki",
+    "term": "Cayma Hakkı",
+    "category": "Finans & Sözleşme",
+    "icon": "check",
+    "plain": "Belirli sözleşmelerde gerekçe göstermeden tek taraflı geri dönme yetkisi.",
+    "example": "Mesafeli satışta yasal süre içinde ürünü iade etme hakkı.",
+    "warning": "Kişiye özel hazırlanan veya çabuk bozulan ürünlerde istisnalar bulunur.",
+    "details": "Süre başlangıcı malın teslimi veya hizmet sözleşmesinin kurulması gibi kalemlere göre değişir.",
+    "examples": [
+      "İnternet alışverişinde iade bildirimi.",
+      "Abonelik veya belirli finansal ürünlerde cayma penceresi."
+    ]
+  },
+  {
+    "id": "veri-sorumlusu",
+    "term": "Veri Sorumlusu",
+    "category": "Resmi İşlemler",
+    "icon": "lock",
+    "plain": "Kişisel verilerin işlenme amaçlarını ve vasıtalarını belirleyen gerçek/tüzel kişi.",
+    "example": "Müşteri kaydı alan şirket, hastane veya dernek.",
+    "warning": "Veri işleyen ile karıştırılmamalı; hukuki sorumluluk ağırlıklı olarak veri sorumlusundadır.",
+    "details": "Aydınlatma, güvenlik tedbirleri ve başvuru yanıtlarından doğrudan sorumludur.",
+    "examples": [
+      "E-ticaret sitesi işletmecisi.",
+      "Çalışan özlük verilerini tutan işveren."
+    ]
+  },
+  {
+    "id": "hukuki-yarar",
+    "term": "Hukuki Yarar",
+    "category": "Borç & Hukuk",
+    "icon": "scale",
+    "plain": "Dava açabilme veya talepte bulunabilme için meşru, güncel ve korunmaya değer menfaat.",
+    "example": "Kendi hakkı etkilenmeyen bir işlemin sırf merakla dava konusu yapılamaması.",
+    "warning": "Dava şartı olduğu için mahkemece re'sen incelenir ve eksikse ret sebebi olur.",
+    "details": "Başka bir yoldan daha kolay elde edilebilecek sonuç için dava açıldığında hukuki yarar tartışılır.",
+    "examples": [
+      "Tespit davasında güncel belirsizliğin bulunması.",
+      "İdari işlemin iptalinde menfaat ihlali."
+    ]
+  },
+  {
+    "id": "kesin-hukum",
+    "term": "Kesin Hüküm",
+    "category": "Borç & Hukuk",
+    "icon": "stamp",
+    "plain": "Olağan kanun yolları kapanmış, aynı taraflar ve konuda artık yeniden dava açılamayan karar.",
+    "example": "İstinaf/temyiz süresi geçmiş veya onanmış mahkeme kararının bağlayıcılığı.",
+    "warning": "İstisnai yargılamanın yenilenmesi halleri dışında dosya geri döndürülemez.",
+    "details": "Hukuki güvenliği sağlar; çelişkili kararların önüne geçer.",
+    "examples": [
+      "Kesinleşmiş alacak veya tapu iptali ilamı.",
+      "Aynı uyuşmazlıkta ikinci davanın usulden reddi."
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hangi kelimeye veya sözcüğe baktınız?</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717'/%3E%3Cpath d='M20 18h26v6H27v7h15v6H27v11h-7V18z' fill='%23f6f4ef'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="masthead reveal-enter">
+    <div class="container masthead-inner">
+      <div>
+        <p class="kicker">Saha Sözlüğü · Açık Kaynak</p>
+        <h1 class="question-title">Hangi kelimeye veya sözcüğe baktınız?</h1>
+        <p class="lead">
+          Tebligat, kira ve sözleşme metinlerindeki ağır ifadeleri sade karşılıklarıyla toplar.
+        </p>
+      </div>
+      <div class="masthead-actions">
+        <kbd class="kbd-tip" title="Aramaya odaklan">/</kbd>
+        <button id="randomTermBtn" type="button" class="ghost-btn">Rastgele</button>
+        <button id="themeToggle" type="button" class="ghost-btn" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="themeLabel">Koyu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container workspace reveal-enter reveal-delay">
+    <aside class="sidebar" aria-label="Filtreler ve kategoriler">
+      <div class="search-box">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Terim veya senaryo ara..."
+          aria-label="Terim ara"
+        />
+      </div>
+
+      <button id="favoritesToggle" type="button" class="fav-filter" aria-pressed="false">
+        <span>Kaydedilenler</span>
+        <span id="favCount" class="tabular-nums">0</span>
+      </button>
+
+      <div class="cat-heading">Kategoriler</div>
+      <nav id="categoryNav" class="cat-list" aria-label="Kategori listesi"></nav>
+    </aside>
+
+    <section class="ledger" aria-label="Terim listesi">
+      <div class="ledger-bar">
+        <span id="resultCount" class="tabular-nums">Yükleniyor...</span>
+        <button id="clearFilters" type="button" class="text-btn">Filtreleri temizle</button>
+      </div>
+      <div id="entriesList" class="entries-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div id="detailModal" class="drawer-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="drawer-panel">
+      <div class="drawer-top">
+        <div>
+          <p id="modalMeta" class="drawer-meta"></p>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <button id="modalClose" type="button" class="ghost-btn" aria-label="Kapat">Kapat</button>
+      </div>
+
+      <p id="modalPlain" class="drawer-plain"></p>
+      <p id="modalDetails" class="drawer-details"></p>
+
+      <div class="drawer-block">
+        <h3>Karşılaşma örnekleri</h3>
+        <ul id="modalExamples"></ul>
+      </div>
+
+      <p id="modalWarning" class="note-box" hidden></p>
+
+      <div class="drawer-actions">
+        <button id="copyLinkBtn" type="button" class="ghost-btn">Bağlantıyı kopyala</button>
+        <button id="filterSameCatBtn" type="button" class="text-btn">Aynı kategoriyi listele</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="colophon reveal-enter reveal-delay-2">
+    <div class="container">
+      <details class="sources-details">
+        <summary>Kaynaklar ve çerçeve notları</summary>
+        <p class="sources-intro">
+          Mevzuat metinlerinin birebir yorumu değil; okuma sırasını kolaylaştıran genel çerçeve notlarıdır.
+        </p>
+        <ul>
+          <li><strong>6098 sayılı TBK:</strong> Sözleşmeler, ibra, kefalet, cezai şart, temerrüt, muacceliyet.</li>
+          <li><strong>2004 sayılı İİK:</strong> İhtiyati haciz, konkordato, haczedilemezlik.</li>
+          <li><strong>7201 sayılı Tebligat Kanunu &amp; UETS:</strong> Resmi bildirim ve süre başlangıcı.</li>
+          <li><strong>6100 sayılı HMK &amp; 5271 sayılı CMK:</strong> İstinaf, temyiz, KYOK.</li>
+          <li><strong>6698 sayılı KVKK:</strong> Aydınlatma metni ve açık rıza.</li>
+          <li><strong>4721 sayılı TMK:</strong> Tereke, intifa hakkı, zilyetlik.</li>
+        </ul>
+      </details>
+
+      <div class="colophon-bottom">
+        <span>Bilgilendirme amaçlıdır; hukuki danışmanlık yerine geçmez.</span>
+        <div class="author-wrap">
+          <span class="author-name" tabindex="0">Ezel Dibek</span>
+          <span class="author-role">Yetkili kişi</span>
+          <a
+            class="author-github"
+            href="https://github.com/ezeldibek"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            github.com/ezeldibek
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
